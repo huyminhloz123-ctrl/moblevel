@@ -1,0 +1,12 @@
+name: MobLevel
+version: 1.0.0
+main: vn.moblevel.MobLevelPlugin
+api-version: '26.3'
+commands:
+  moblevel:
+    description: Quản lý MobLevel
+    aliases: [ml]
+    permission: moblevel.admin
+permissions:
+  moblevel.admin:
+    default: op

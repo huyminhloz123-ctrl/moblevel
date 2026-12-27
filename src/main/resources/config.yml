@@ -1,0 +1,22 @@
+mob:
+  days-per-level: 10      # số ngày Minecraft cho 1 level
+  max-level: 50
+  health-per-level: 0.15  # +15% máu mỗi level
+  damage-per-level: 0.10  # +10% sát thương
+  speed-per-level: 0.01   # +1% tốc độ
+  max-speed-bonus: 0.30
+  armor-per-level: 0.5    # +0.5 điểm giáp
+  show-name: true
+  announce: true
+enchant:
+  enabled: true
+  default-max: 10         # level X
+  overrides:              # tên enchant: max riêng
+    quick_charge: 3
+    lure: 3
+    depth_strider: 3
+  table-bonus-chance: 0.35  # xác suất cộng thêm từng level ở ô 30
+  anvil-max-cost: 39        # từ 40 client hiện "Too Expensive"
+data:
+  start-day: -1
+  level-offset: 0
